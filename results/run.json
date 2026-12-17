@@ -1,0 +1,16 @@
+{
+  "dataset": "SciFact (BEIR)",
+  "archive_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+  "split": "test",
+  "documents": 5183,
+  "queries": 300,
+  "gold_pairs": 339,
+  "queries_with_multiple_gold": 23,
+  "mean_document_tokens": 225.22130040517075,
+  "vocabulary": 35734,
+  "python": "3.12.16",
+  "token_pattern": "[a-z0-9]+",
+  "bm25_k1": 1.2,
+  "bm25_b": 0.75,
+  "top_k": 3
+}

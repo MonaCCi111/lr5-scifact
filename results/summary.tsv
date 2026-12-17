@@ -1,0 +1,3 @@
+method	hits	queries	hit_at_3_percent
+tfidf	184	300	61.333333
+bm25	210	300	70.000000
